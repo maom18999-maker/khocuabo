@@ -1,0 +1,97 @@
+body {
+    background-color: #d32f2f;
+    color: #ffeb3b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.tet-container {
+    border: 5px double #ffeb3b;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 10;
+    max-width: 90%;
+    transition: opacity 0.5s;
+}
+
+.year { 
+    font-size: 3.5em; 
+    font-weight: bold; 
+    margin: 10px 0;
+    color: #fff176;
+    text-shadow: 3px 3px 5px rgba(0,0,0,0.5);
+}
+
+.message p {
+    font-size: 1.25em;
+    line-height: 1.8;
+    font-style: italic;
+    color: #ffffff;
+    margin: 20px 0;
+}
+
+.message strong {
+    display: block;
+    margin-top: 15px;
+    font-size: 1.4em;
+    color: #ffeb3b;
+}
+
+button {
+    background-color: #ffeb3b;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #d32f2f;
+    transition: 0.3s;
+}
+
+button:hover { transform: scale(1.1); }
+
+/* Hiệu ứng Bao lì xì */
+#lixi-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+    display: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+.lixi-packet {
+    font-size: 150px;
+    filter: drop-shadow(0 0 20px gold);
+    animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(-30px); }
+}
+
+/* Hiệu ứng hoa mai rơi */
+.petal {
+    position: fixed;
+    top: -10px;
+    background: radial-gradient(circle, #ffeb3b, #fbc02d);
+    border-radius: 150% 0 150% 0;
+    opacity: 0.8;
+    z-index: 1;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to { transform: translateY(100vh) rotate(360deg); }
+}
